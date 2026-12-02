@@ -1,0 +1,19 @@
+// Symulator enkodera – Tang Nano 9K (GW1NR-LV9QN88PC6/I5)
+// Banki 17-63 = 3,3 V; diody 10-16 = bank 1,8 V.
+IO_LOC "clk" 52;        IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC "uart_tx_o" 17;  IO_PORT "uart_tx_o" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "uart_rx_i" 18;  IO_PORT "uart_rx_i" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// Wyjścia enkodera (3,3 V)
+IO_LOC "enc_a" 25;      IO_PORT "enc_a" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "enc_b" 26;      IO_PORT "enc_b" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "enc_z" 27;      IO_PORT "enc_z" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC "enc_step" 28;   IO_PORT "enc_step" IO_TYPE=LVCMOS33 DRIVE=8;   // impuls kroku – do pomiarów
+
+// Diody (aktywne zerem)
+IO_LOC "led[0]" 10; IO_PORT "led[0]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led[1]" 11; IO_PORT "led[1]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led[2]" 13; IO_PORT "led[2]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led[3]" 14; IO_PORT "led[3]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led[4]" 15; IO_PORT "led[4]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led[5]" 16; IO_PORT "led[5]" IO_TYPE=LVCMOS18 DRIVE=8;
